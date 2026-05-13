@@ -6,6 +6,19 @@
     box-sizing: border-box;
 } 
 
+.link{
+ font-size: 25px;
+ padding: 50px;
+ display: flex;
+ flex-direction: column;
+
+}
+
+.link a{
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: #073b66;
+}
 .container{
     width: 1000px;
     height: 600px;
